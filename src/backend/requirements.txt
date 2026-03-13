@@ -244,7 +244,7 @@ pydantic==2.10.2
     #   openai
 pydantic-core==2.27.1
     # via pydantic
-pyjwt==2.10.1
+pyjwt==2.12.0
     # via msal
 python-dotenv==1.0.1
     # via
